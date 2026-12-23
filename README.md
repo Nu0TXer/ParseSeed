@@ -1,5 +1,7 @@
 # ParseSeed
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A compact integer programming language with a Flex lexer, Bison parser, abstract syntax tree (AST), and tree-walking interpreter, written in C.
 
 ParseSeed is designed to make the path from source text to tokens, syntax structure, and evaluation easy to explore. It uses a small C-like syntax and keeps the parsing and execution stages separate.
