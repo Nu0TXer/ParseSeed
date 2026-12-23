@@ -1,0 +1,6 @@
+// ParseSeed demo: read two integers, then calculate with +, - and *.
+input x;
+input y;
+let result = x + y * 2;
+print result;
+print (x - y) * 3;

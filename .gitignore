@@ -1,0 +1,29 @@
+# Generated parser/lexer code and executable
+/parseseed
+/syntax.tab.c
+/syntax.tab.h
+/lexical.yy.c
+*.o
+*.out
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
+*.swo
+
+# Local build/test output
+/build/
+/dist/
+*.log
+
+# Keep personal documents and local media out of the source repository
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.mp4
+*.mov
